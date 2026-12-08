@@ -1,0 +1,16 @@
+{
+  "name": "Моя идеальная маска — TaShé Professional (демо)",
+  "short_name": "Моя маска",
+  "description": "Мобильный подбор маски по пяти вопросам",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#fffafa",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
